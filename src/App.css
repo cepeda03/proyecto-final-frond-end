@@ -1,0 +1,10 @@
+:root {
+ --bg: #0a0a14; /* Fondo principal */
+ --bg2: #0f0f1f; /* Fondo secundario */
+ --accent: #6ee7b7; /* Color de acento (verde menta) */
+ --accent2: #38bdf8; /* Acento secundario (celeste) */
+ --text: #e2e8f0; /* Texto principal */
+ --muted: #94a3b8; /* Texto secundario */
+ --card-bg: rgba(255,255,255,0.04);
+ --border: rgba(255,255,255,0.08);
+}
